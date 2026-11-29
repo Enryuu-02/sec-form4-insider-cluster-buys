@@ -1,0 +1,20 @@
+{
+  "title": "SEC Form 4 Insider Purchases (US, 2022-2026 Q3)",
+  "id": "mtitoadhip/sec-form4-insider-cluster-buys",
+  "subtitle": "Open-market insider purchases, cluster-buy signals and event-study returns",
+  "description": "Derived dataset from the SEC Insider Transactions Data Sets (Form 3/4/5, quarterly ZIPs 2022Q1-2026Q3).\n\nContents: open-market purchases only (transaction code P, acquired), plus cluster-buy signals (>=2 distinct reporting owners AND >=2 distinct accession numbers buying the same issuer within 10 calendar days), the point-in-time signal date (filing date that completed the cluster), and event-study returns 21/63 trading days after entry (close of the first trading day after the signal date) as well as excess returns versus SPY and versus the median stock of the price universe.\n\nResult of the backtest: no exploitable edge. Excess return versus SPY is +0.19% (21d, t=-0.76) and -0.34% (63d, t=-0.64) before costs; net of 20 bps round-trip costs it is -0.01% / -0.54%. The median excess return is negative, so the small positive mean comes from a right tail. Cluster buys beat single insider purchases by only ~1 pp (21d: t=+2.98, 63d: t=+1.54).\n\nRaw SEC documents are public domain; code is MIT. Stock prices are NOT included (Nasdaq data is proprietary) - only derived returns computed against them. Not investment advice.",
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ],
+  "keywords": [
+    "finance",
+    "investing",
+    "stocks",
+    "sec",
+    "insider-trading"
+  ],
+  "isPrivate": false,
+  "collaborators": []
+}
